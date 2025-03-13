@@ -1,4 +1,4 @@
-# Cos'è ComfyUI?
+## Cos'è ComfyUI?
 
 E' una web UI, basata su [Litegraph.js](https://github.com/jagenjo/litegraph.js), fatta a nodi e quindi incredibilmente customizzabile, capace di andare incontro a praticamente qualsiasi esigenza.
 
