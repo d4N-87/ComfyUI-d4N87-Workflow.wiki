@@ -1,7 +1,3 @@
-# Wiki workflow d4N87 su ComfyUI
-
-In questa sezione troverete alcune informazioni su come usare questi workflow, per generare in locale con i modelli AI.
-
 
 ***
 ### Per cosa sono questi file?
