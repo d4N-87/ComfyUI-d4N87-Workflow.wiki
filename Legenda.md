@@ -41,6 +41,7 @@
 | **Outpainting** | Utilizzato per espandere l'immagine, andando a generare oltre i bordi esistenti |
 | **GGUF** | Versione quantizzata dei modelli, divisi in Q con un numero associato, l'8 è la versione più elevata confrontabile con l'FP16, sono consigliabili perché meno pesanti lato VRAM |
 | **FP16** | Solitamente la versione con la qualità più alta dei modelli, ma anche la più pesante |
+| **BF16** | Versione che si avvicina all'FP16, ma meno pesante (compatibile dalle RTX 30 in su) |
 | **FP8** | Versione più avvicinabile con meno GB di VRAM rispetto alla FP16, solitamente in versione e4m3fn, consigliabile la versione scaled se disponibile |
 | **LoRa** | Micro modelli dedicati a soggetti, oggetti, stili, ecc. da associare al modello principale compatibile. Un LoRa di un modello non è compatibile con un altro (es. un LoRa di FLUX non funziona con Stable Diffusion) |
 | **Prompt** | Testo in input che descrive come dovrà essere la generazione |
