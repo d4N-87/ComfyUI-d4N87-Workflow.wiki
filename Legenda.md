@@ -11,10 +11,12 @@
 | [**CogVideoX**](https://huggingface.co/THUDM/CogVideoX-5b)  | modello per generare video  |
 | [**Cosmos**](https://huggingface.co/nvidia/Cosmos-1.0-Diffusion-7B-Text2World) | modello per generare video |
 | [FLUX.1](https://huggingface.co/black-forest-labs/FLUX.1-dev) | modello per generare immagini |
+| [HiDream-I1](https://github.com/HiDream-ai/HiDream-I1) | modello per generare immagini |
 | [Hunyuan-DiT](https://huggingface.co/Tencent-Hunyuan/HunyuanDiT) | modello per generare immagini |
+| [Hunyuan3D-2](https://github.com/Tencent/Hunyuan3D-2) | modello per generare mesh 3D |
 | [**HunyuanVideo**](https://huggingface.co/tencent/HunyuanVideo) | modello per generare video |
-| [**LivePortrait**](https://huggingface.co/KwaiVGI/LivePortrait) | modello per modificare l'espressione del volto alle immagini e ai video |
 | [**LTXVideo**](https://huggingface.co/Lightricks/LTX-Video) | modello per generare video |
+| [**LivePortrait**](https://huggingface.co/KwaiVGI/LivePortrait) | modello per modificare l'espressione del volto alle immagini e ai video |
 | [**MMAudio**](https://huggingface.co/hkchengrex/MMAudio) | modello per generare l'audio dei video |
 | [**PixArt-Sigma**](https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS) | modello per generare immagini |
 | [**SC - Stable Cascade**](https://huggingface.co/stabilityai/stable-cascade) | modello per generare immagini |
