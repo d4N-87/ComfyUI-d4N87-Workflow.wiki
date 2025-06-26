@@ -7,7 +7,7 @@
 
 | Modello  | Descrizione |
 | ------------- | ------------- |
-| [**ACE-Step**](https://huggingface.co/ACE-Step/ACE-Step-v1-3.5B)  | modello per generare immagini  |
+| [**ACE-Step**](https://huggingface.co/ACE-Step/ACE-Step-v1-3.5B)  | modello per generare musica  |
 | [**AuraFlow**](https://huggingface.co/fal/AuraFlow-v0.3)  | modello per generare immagini  |
 | [**CogVideoX**](https://huggingface.co/THUDM/CogVideoX-5b)  | modello per generare video  |
 | [**Cosmos**](https://huggingface.co/nvidia/Cosmos-1.0-Diffusion-7B-Text2World) | modello per generare video |
