@@ -25,6 +25,7 @@
 | [**SDXL - Stable Diffusion XL**](https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) | modello per generare immagini |
 | [**SVD - Stable Video Diffusion**](https://huggingface.co/stabilityai/stable-video-diffusion-img2vid-xt-1-1) | modello per generare video |
 | [**Wan2.1**](https://huggingface.co/Wan-AI/Wan2.1-T2V-14B) | modello per generare video |
+| [**Wan2.1  VACE**](https://huggingface.co/Wan-AI/Wan2.1-VACE-14B) | modello per generare video |
 
 ***
 
