@@ -46,4 +46,4 @@ Queste sigle indicano la "precisione" e il formato di un modello. La scelta impa
 | **FP8** (8-bit Float) | **Massima Efficienza.** Qualità leggermente inferiore, ma un consumo di VRAM molto ridotto. | Se hai una GPU con poca VRAM (es. 6-8 GB) e vuoi comunque usare modelli pesanti. |
 | **GGUF** (Quantized) | **Super Versatile.** Un formato "compresso" che può girare anche su CPU o su hardware diverso da NVIDIA. | La scelta obbligata se non hai una GPU NVIDIA, pochi GB di VRAM o se vuoi sperimentare modelli che girano sulla CPU. La qualità varia (Q8 è la migliore). |
 
-**In sintesi:** Parti da **BF16** o **FP16**. Se la VRAM non basta, scendi a **FP8**. Usa **GGUF** per la CPU o per hardware specifico.
+**In sintesi:** Parti da **BF16** o **FP16**. Se la VRAM non basta, scendi a **FP8**. Usa **GGUF** se hai pochi GB di VRAM, per la CPU o per hardware specifico.
