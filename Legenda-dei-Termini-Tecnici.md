@@ -41,9 +41,9 @@ Queste sigle indicano la "precisione" e il formato di un modello. La scelta impa
 
 | Formato | Descrizione | Quando Usarlo |
 | :--- | :--- | :--- |
-| **FP16** (Half Precision) | **Massima Qualità.** È lo standard per le performance migliori, ma richiede più VRAM. | Se hai una GPU potente (es. RTX 3080/4080 in su) e vuoi il miglior risultato possibile. |
+| **FP16** (Half Precision) | **Massima Qualità.** È lo standard per le performance migliori, ma richiede più VRAM. | Se hai una GPU potente (es. RTX 3090/4090 in su) e vuoi il miglior risultato possibile. |
 | **BF16** (BFloat16) | **Ottimo Compromesso.** Qualità quasi identica a FP16, ma consuma un po' meno VRAM. | La scelta migliore per le GPU NVIDIA dalla serie 30 in su, se FP16 è troppo pesante. |
 | **FP8** (8-bit Float) | **Massima Efficienza.** Qualità leggermente inferiore, ma un consumo di VRAM molto ridotto. | Se hai una GPU con poca VRAM (es. 6-8 GB) e vuoi comunque usare modelli pesanti. |
-| **GGUF** (Quantized) | **Super Versatile.** Un formato "compresso" che può girare anche su CPU o su hardware diverso da NVIDIA. | La scelta obbligata se non hai una GPU NVIDIA o se vuoi sperimentare modelli che girano sulla CPU. La qualità varia (Q8 è la migliore). |
+| **GGUF** (Quantized) | **Super Versatile.** Un formato "compresso" che può girare anche su CPU o su hardware diverso da NVIDIA. | La scelta obbligata se non hai una GPU NVIDIA, pochi GB di VRAM o se vuoi sperimentare modelli che girano sulla CPU. La qualità varia (Q8 è la migliore). |
 
 **In sintesi:** Parti da **BF16** o **FP16**. Se la VRAM non basta, scendi a **FP8**. Usa **GGUF** per la CPU o per hardware specifico.
