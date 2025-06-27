@@ -1,11 +1,32 @@
+# Benvenuto nella Wiki dei Workflow di d4N87!
 
-***
-### Per cosa sono questi file?
+Ciao ragazzi, io sono Dan! 
 
-Quello che trovate nel repository sono i file .json, ovvero come salva i workflow ComfyUI. Questi file quindi sarà possibile aprirli direttamente con questa web UI, seguendo poi eventualmente la guida per capire come funzionano.
+Questa Wiki è la guida ufficiale per comprendere e utilizzare al meglio i workflow che trovate nel mio [repository su GitHub](https://github.com/d4N-87/ComfyUI-d4N87-Workflow). L'ho creata per rispondere alle domande più comuni e per spiegare i concetti chiave che incontrerete usando i miei file.
 
+Consideratela il "libretto di istruzioni" dei miei progetti!
 
-***
-### Come usare la wiki?
+---
 
-Qui sulla destra trovate le varie pagine, con alcune delle informazioni base per iniziare.
+### Come è Strutturata questa Guida
+
+Ho diviso la Wiki in sezioni chiare per aiutarvi a trovare subito quello che cercate. Potete usare il menu a destra per navigare.
+
+Ecco cosa troverete:
+
+*   [[Per Iniziare con i Miei Workflow]]
+    > **Parti da qui se è la prima volta che usi i miei file.** Troverai i passaggi fondamentali per caricare un workflow e installare gli strumenti essenziali, come il ComfyUI-Manager.
+
+*   [[Legenda dei Termini Tecnici|Legenda]]
+    > `CFG`, `Sampler`, `VAE`, `LoRA`... Se questi termini ti confondono, questa è la sezione per te. Spiego in modo semplice cosa significano nel contesto dei miei workflow.
+
+*   [[Guida alla Struttura del Repository|Versioni e molteplici workflow]]
+    > Ti sei mai chiesto perché un workflow si chiama `v0.2` o perché ci sono più file in una cartella? Qui trovi tutte le risposte sulla logica con cui organizzo il repository.
+
+---
+
+### I File del Repository: i `.json`
+
+I file che scarichi dal repository hanno estensione `.json`. Questo è il formato con cui ComfyUI salva un intero flusso di lavoro, inclusi tutti i nodi, le connessioni e le impostazioni.
+
+Per usarli, ti basterà **trascinare il file `.json` direttamente dentro l'interfaccia web di ComfyUI**.
