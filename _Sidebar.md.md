@@ -2,8 +2,8 @@
 
 *   **[Home](Home)**
 *   **[Per Iniziare](Per-Iniziare-con-i-Miei-Workflow)**
-*   **[Legenda](Legenda)**
-*   **[Guida al Repository](Guida-alla-Struttura-del-Repository)**
+*   **[Legenda](Legenda-dei-Termini-Tecnici)**
+*   **[Guida al Repository](Per-Iniziare-con-i-Miei-Workflow)**
 
 ---
 
