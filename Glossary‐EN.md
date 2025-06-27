@@ -1,4 +1,4 @@
-[[Versione Italiana|Legenda]]
+[[Versione Italiana|Legenda-dei-Termini-Tecnici]]
 
 ---
 
