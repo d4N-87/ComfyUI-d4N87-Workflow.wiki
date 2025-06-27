@@ -21,10 +21,10 @@ Ecco cosa troverete:
 *   [[Per Iniziare con i Miei Workflow]]
     > **Parti da qui se è la prima volta che usi i miei file.** Troverai i passaggi fondamentali per caricare un workflow e installare gli strumenti essenziali, come il ComfyUI-Manager.
 
-*   [[Legenda dei Termini Tecnici|Legenda]]
+*   [[Legenda dei Termini Tecnici|Legenda-dei-Termini-Tecnici]]
     > `CFG`, `Sampler`, `VAE`, `LoRA`... Se questi termini ti confondono, questa è la sezione per te. Spiego in modo semplice cosa significano nel contesto dei miei workflow.
 
-*   [[Guida alla Struttura del Repository|Versioni e molteplici workflow]]
+*   [[Guida alla Struttura del Repository|Guida-alla-Struttura-del-Repository]]
     > Ti sei mai chiesto perché un workflow si chiama `v0.2` o perché ci sono più file in una cartella? Qui trovi tutte le risposte sulla logica con cui organizzo il repository.
 
 ---
