@@ -1,3 +1,7 @@
+[[English Version|Glossary-EN]]
+
+---
+
 # Legenda: il Dizionario dei Miei Workflow
 
 In questa pagina ho raccolto tutti i termini tecnici che potreste incontrare usando i miei workflow. L'obiettivo è semplice: fare chiarezza.
