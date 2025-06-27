@@ -10,6 +10,6 @@
 ### 🇬🇧 English Guide
 
 *   **[Home](Home‐EN)**
-*   **[Getting Started](Getting-Started-with-My-Workflows-EN)**
+*   **[Getting Started](Getting-Started-with-My-Workflows‐EN)**
 *   **[Glossary](Glossary-EN)**
 *   **[Repository Guide](Repository-Structure-Guide-EN)**
