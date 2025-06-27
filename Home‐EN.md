@@ -1,3 +1,7 @@
+[[Versione Italiana|Home]]
+
+---
+
 # Welcome to the d4N87's Workflows Wiki!
 
 Hi guys, I'm Dan!
