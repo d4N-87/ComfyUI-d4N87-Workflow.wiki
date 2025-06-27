@@ -1,3 +1,7 @@
+[[English Version|Repository-Structure-Guide-EN]]
+
+---
+
 # Guida alla Struttura del Repository
 
 In questa pagina spiego la logica con cui organizzo i file nel repository. Capire questo vi aiuterà a scegliere sempre il workflow giusto.
